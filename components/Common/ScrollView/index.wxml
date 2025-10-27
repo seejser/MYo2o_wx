@@ -1,0 +1,15 @@
+<!--components/Common/ScrollView/index.wxml-->
+<scroll-view 
+  scroll-y="true"
+  refresher-enabled="true"
+  class="scrollViewBox"
+  lower-threshold="{{150}}"
+  refresher-triggered = "{{refresh}}"
+  bindrefresherrefresh="refresh"
+  bindscrolltolower="scrollLower">
+  <slot name="content"></slot>
+  <view class="tipTextBox" wx:if="{{status}}">加载中...</view>
+  <view class="tipTextBox" wx:if="{{emptyTip}}">暂无数据</view>
+  <view class="tipTextBox" wx:if="{{!emptyTip && noMore}}">{{noMoreText}}</view>
+  
+</scroll-view >

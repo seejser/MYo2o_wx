@@ -1,0 +1,15 @@
+/* components/Common/ScrollView/index.wxss */
+.scrollViewBox{
+  height: 100%;
+  position: relative;
+}
+.tipTextBox{
+  width: 100%;
+  text-align: center;
+  font-size: 26rpx;
+  color: #888888;
+  margin-top: 20rpx;
+  margin-bottom: 40rpx;
+  box-sizing: border-box;
+  padding-bottom: 100rpx;
+}

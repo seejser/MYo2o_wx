@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "ScollView": "/components/Common/ScrollView/index",
+    "MsgModal":"/components/Msg/MsgModal/index"
+  }
+  
+}

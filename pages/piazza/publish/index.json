@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "MyNavigation": "/components/MyNavigation/index",
+    "ImageListUpload": "/components/Image/ImageListUpload/index"
+    
+  }
+}

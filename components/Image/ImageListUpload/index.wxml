@@ -1,0 +1,27 @@
+<!--components/Image/ImageListUpload/index.wxml-->
+<view class="uploadImageListBox">
+  <view
+    wx:for="{{list}}" 
+    wx:key="index"
+    class="picBox" >
+    <view class="picMainBox">
+      <image 
+        class="image" 
+        src="{{item}}" 
+        mode="aspectFill" 
+        data-url="{{item}}"
+        bindtap="previewImage" />
+    </view>
+    <image 
+      data-index="{{index}}"
+      bindtap="deletePic" 
+      src="/res/images/delete_icon.png" 
+      class="deleteIcon" />
+  </view>
+  <UploadImage
+    wx:if="{{picMaxCount > 0}}"
+    style="margin-right:25rpx;margin-bottom:25rpx;"
+    binduploadSuccess="picUploadSuccess" 
+    max-count="{{picMaxCount}}">
+  </UploadImage>
+</view>

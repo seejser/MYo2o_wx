@@ -1,0 +1,39 @@
+/* components/Image/ImageListUpload/index.wxss */
+.uploadImageListBox{
+  display: flex;
+  display: -webkit-flex;
+  align-items: center;
+  -webkit-align-items:center;
+  flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-webkit-flex-wrap: wrap;
+}
+.uploadImageListBox .picBox{
+  margin-right: 20rpx;
+  margin-bottom: 20rpx;
+  position: relative;
+}
+.uploadImageListBox .picBox .picMainBox{
+  width: 156rpx;
+  height: 156rpx;
+  box-shadow: 0rpx 4rpx 6rpx 0rpx rgba(109, 109, 109, .8);
+  border-radius: 8rpx;
+  overflow: hidden;
+  position: relative;
+}
+.uploadImageListBox .picBox .image{
+  width: 156rpx;
+  height: 156rpx;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform:translate(-50%,-50%);
+}
+.uploadImageListBox .picBox .deleteIcon{
+  width: 52rpx;
+  height: 52rpx;
+  position: absolute;
+  top: -14rpx;
+  right: -14rpx;
+  z-index: 2;
+}

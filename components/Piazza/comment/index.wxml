@@ -1,0 +1,23 @@
+<!--components/Model/piazza/comment/index.wxml-->
+
+<view class="commentBigBox">
+  <BottoomModel wx:if="{{comVisible}}">
+    <view slot="content">
+      <view class="commentBox">
+        <view class="titleBox">
+          <text>评论详情</text>
+          <image class="close" src="/res/images/square/close_icon.png" mode="scaleToFill" bindtap="closeCom" />
+        </view>
+        
+        <view class="commentMainBox" wx:if="{{comList}}">
+          <view class="commentItemBox" wx:for="{{comList}}" wx:key="_id">
+            <CommentModel bindaddChildId="addChildId" postId="{{postId}}" comItem="{{item}}"></CommentModel>
+          </view>
+        </view>
+
+        <!-- 评论 -->
+        <input class="commentInput" type="text" model:value="{{comValue}}" bindinput="fn" placeholder="说点什么..." bindconfirm="postComments"/>
+      </view>
+    </view>
+  </BottoomModel>
+</view>

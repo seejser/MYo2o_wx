@@ -1,0 +1,20 @@
+<!--pages/piazza/publish/index.wxml-->
+<view class="mainView">
+  <image class="pageTopBg" src="/res/images/page_top_bg.png" />
+  <MyNavigation showBack="{{true}}" title-name="发帖子"></MyNavigation>
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+
+    <view class="addPostsMainBox">
+      <view class="textBox">
+        <textarea class="textInput" model:value="{{content}}" placeholder="输入内容..." bindinput="fn" />
+      </view>
+      <view>
+        <ImageListUpload list="{{picList}}" bindpicChange="picChange" max-count="9"></ImageListUpload>
+      </view>
+      <view class="btn" bindtap="addPostCreate">
+        发布
+      </view>
+    </view>
+
+  </view>
+</view>

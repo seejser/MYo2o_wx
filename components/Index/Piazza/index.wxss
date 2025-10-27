@@ -1,0 +1,79 @@
+/* components/Index/Piazza/index.wxss */
+.piazza {
+  position: relative;
+  min-height: 100%;
+  box-sizing: border-box;
+  overflow-y: hidden;
+  
+}
+
+.squareTitle {
+  position: relative;
+  width: 100%;
+}
+
+.bg {
+  width: 100%;
+  height: 300rpx;
+  position: absolute;
+  top: 0%;
+  left: 0%;
+  right: 0%;
+}
+
+
+/* 搜索框 */
+.searchBigBox {
+  width: 690rpx;
+  height: 80rpx;
+  
+  margin: 20rpx auto;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.addBox {
+  display: flex;
+  align-items: center;
+  margin-left: 30rpx;
+  margin-bottom: 40rpx;
+  
+}
+
+.addImg {
+  width: 48rpx;
+  height: 48rpx;
+}
+
+.inputBox {
+  width: 612rpx;
+  height: 80rpx;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  margin-left: 30rpx;
+  border-radius: 70rpx;
+  margin-bottom: 40rpx;
+
+}
+
+.searchImg {
+  width: 32rpx;
+  height: 32rpx;
+  margin: 0 20rpx;
+}
+
+.searchInput {
+  font-size: 26rpx;
+}
+
+/* 广场帖子 */
+.scollViewBigBox {
+  border-radius: 20rpx;
+  background-color: #fff;
+}

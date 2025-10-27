@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "MyNavigation": "/components/MyNavigation/index",
+    "FooterNav": "/components/FooterNav/index",
+    "Home": "/components/Index/Home/index",
+    "Mine": "/components/Index/Mine/index",
+    "Piazza": "/components/Index/Piazza/index",
+    "Msg": "/components/Index/Msg/index"
+  }
+}

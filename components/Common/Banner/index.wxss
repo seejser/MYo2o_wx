@@ -1,0 +1,46 @@
+/* components/Common/Banner/index.wxss */
+.swiperView{
+  position: relative;
+}
+.bannerSwiper{
+  height: 300rpx;
+}
+.bannerSwiper .swiperItem{
+  text-align: center;
+}
+.bannerSwiper .swiperItem .bannerPic{
+  width: 690rpx;
+  height: 300rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+}
+.swiperView .dots{
+  position: absolute;
+  width: 100%;
+  bottom: 30rpx;
+  display:flex;
+  display: -webkit-flex;
+  align-items: center;
+  justify-content: flex-start;
+  -webkit-align-items: center;
+  -webkit-justify-content: flex-start;
+  padding-left: 80rpx;
+}
+.swiperView .dots .dot{
+  width: 8rpx;
+  height: 8rpx;
+  background:#FFF;
+  margin:0 6rpx;
+  border-radius: 4rpx;
+}
+.swiperView .dots .dot.active{
+  width: 34rpx;
+  height: 8rpx;
+}
+.templateBannerBox{
+  width: 690rpx;
+  height: 270rpx;
+  border-radius: 14rpx;
+  background: #f0f0f0;
+  margin-left: 30rpx;
+}

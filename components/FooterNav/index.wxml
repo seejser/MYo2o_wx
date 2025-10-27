@@ -1,0 +1,23 @@
+<!--components/FooterNav/index.wxml-->
+<view class="footerNav" style="bottom:{{tabbarHeight}}px" >
+  <view class="mainFooterNav">
+    <view class="footerNavItem" wx:for="{{tabList}}" wx:key="index" bindtap="tabChange" data-tab="{{index}}" >
+      <view class="commonIconView" wx:if="{{tabIndex != index && !item.main_btn}}">
+        <image src="{{item.common_icon}}"></image>
+        <div class="tabNameBox">{{item.name}}</div>
+      </view>
+      <view class="mainBtn" wx:elif="{{item.main_btn}}">
+        <view class="mainBtnIcon">
+          <image src="{{item.common_icon}}"></image>
+        </view>        
+        <div class="tabNameBox">{{item.name}}</div>
+      </view>
+      <view class="commonIconView active" wx:else>
+        <image src="{{item.active_icon}}"></image>
+        <div class="tabNameBox"> {{item.name}}</div>
+      </view>
+    </view>
+  </view>
+  
+</view>
+

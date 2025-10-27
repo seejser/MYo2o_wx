@@ -1,0 +1,76 @@
+/* components/Image/ImageListUploadVertical/index.wxss */
+
+/* 上传证件照 */
+.uploadImageBox{
+  width: 690rpx;
+  height: 360rpx;
+  margin-top: 40rpx;
+  background: #FFFFFF;
+  border: 1rpx dashed #eaedf5;
+  border-radius: 10rpx;
+  position: relative;
+  text-align: center;
+}
+.uploadImageBox .uploadImage{
+  width: 48rpx;
+  height: 48rpx;
+  display: block;
+  position: absolute;
+  top: 128rpx;
+  left: 322rpx;
+
+}
+.uploadText{
+  margin-top: 188rpx;
+  font-size: 26rpx;
+  color: #005EFF;
+}
+.uploadMaxText{
+  margin-top: 188rpx;
+  font-size: 26rpx;
+  line-height: 44rpx;
+  color: #FC4F52;
+}
+
+.uploadImageListBox{
+  margin-top: 24rpx;
+  display: flex;
+  display: -webkit-flex;
+  align-items: center;
+  -webkit-align-items:center;
+  flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+  -ms-webkit-flex-wrap: wrap;
+}
+.uploadImageListBox .picBox{
+  margin-right: 20rpx;
+  margin-bottom: 30rpx;
+  position: relative;
+}
+.uploadImageListBox .picBox:nth-child(4n){
+  margin-right: 0;
+}
+.uploadImageListBox .picBox .picMainBox{
+  width: 156rpx;
+  height: 156rpx;
+  box-shadow: 0rpx 4rpx 6rpx 0rpx rgba(109, 109, 109, .8);
+  border-radius: 8rpx;
+  overflow: hidden;
+  position: relative;
+}
+.uploadImageListBox .picBox .image{
+  width: 156rpx;
+  height: 156rpx;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform:translate(-50%,-50%);
+}
+.uploadImageListBox .picBox .deleteIcon{
+  width: 52rpx;
+  height: 52rpx;
+  position: absolute;
+  top: -14rpx;
+  right: -14rpx;
+  z-index: 2;
+}

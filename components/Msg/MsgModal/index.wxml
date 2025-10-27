@@ -1,0 +1,12 @@
+<!--components/Msg/index.wxml-->
+<view class="msgItem"  wx:if="{{magItem}}">
+    <!-- <image class="msgImg" src="{{magItem.style == 1 ? '/res/images/msg/smallBell.png' : '/res/images/msg/news.png'}}" mode="scaleToFill" /> -->
+    <image class="msgImg" src="/res/images/msg/news.png" mode="scaleToFill" />
+    <view class="msgConBox">
+      <!-- <view class="msgTitle">{{magItem.style == 1 ? '系统通知' : '消息通知'}}</view> -->
+      <view class="msgTitle">消息通知</view>
+      <view class="msgText">{{magItem.content}}</view>
+    </view>
+    <view class="msgDate">{{dateTime}}</view>
+
+</view>

@@ -1,0 +1,25 @@
+<!--components/Common/Banner/index.wxml-->
+<view class="swiperView" >
+  <swiper
+    wx:if="{{list && list.length > 0}}"
+    bindchange="swiperChange" 
+    class="bannerSwiper"
+    autoplay="true" 
+    interval="4000" 
+    duration="500">
+    <block wx:for="{{list}}" wx:key="index" >
+      <swiper-item class="swiperItem" bindtap="bannerChoose" data-value="{{item}}">
+        <image class="bannerPic" src="{{item.pic}}" model="heightFix"></image>
+      </swiper-item>
+    </block>
+  </swiper>
+  <view class="dots">
+    <block wx:for="{{list}}" wx:key="index">
+      <view class="dot{{index == current ? ' active' : ''}}"></view>
+    </block>
+  </view> 
+  <view 
+    wx:if="{{!list || list.length <= 0}}"
+    class="templateBannerBox"></view> 
+</view>
+

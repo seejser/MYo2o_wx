@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "MyNavigation": "/components/MyNavigation/index",
+    "BottomModel": "/components/Common/BottomModel/index"
+  }
+}

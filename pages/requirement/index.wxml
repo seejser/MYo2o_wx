@@ -1,0 +1,43 @@
+<!--pages/publish/index.wxml-->
+<view class="mainView">
+  <image class="pageTopBg" src="/res/images/page_top_bg.png" />
+  <MyNavigation showBack="{{true}}" title-name="提交需求"></MyNavigation>
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+    <!-- 提交需求 -->
+    <view class="addDemandBigBox">
+      <view class="addDemandBox">
+        <!-- 业务办理 -->
+        <view class="bannerBox" wx:if="{{bannerState}}">
+          <view class="left">
+            <image class="leftImg" src="{{detailData.pic}}" mode="heightFix" />
+          </view>
+          <view class="right">
+            <view class="title">{{detailData.title}}</view>
+            <view class="text">{{detailData.scopeList[0]}}</view>
+            <view class="price">¥{{detailData.amount}}</view>
+          </view>
+        </view>
+        <view class="hr" wx:if="{{bannerState}}"></view>
+        <!-- 表 -->
+
+        <view class="fromBox">
+          <view class="fromTitle">联系人</view>
+          <input class="fromInput" type="text" model:value="{{userName}}" bindinput="fn" />
+        </view>
+
+        <view class="fromBox">
+          <view class="fromTitle">联系电话</view>
+          <input class="fromInput" maxlength="11" type="number" model:value="{{mobile}}" bindinput="fn" />
+        </view>
+
+        <view class="fromBox">
+          <view class="fromTitle">需求描述</view>
+          <textarea class="fromText" model:value="{{content}}" bindinput="fn" />
+        </view>
+        <button class="addDemandDtn" bindtap="create">提交</button>
+
+
+      </view>
+    </view>
+  </view>
+</view>

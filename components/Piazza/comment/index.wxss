@@ -1,0 +1,46 @@
+/* components/Model/piazza/comment/index.wxss */
+.commentBigBox{
+}
+
+.commentBox{
+  width: 750rpx;
+  height: 914rpx;
+  background-color: rgb(255, 255, 255);
+  position: absolute;
+  bottom: 0%;
+  border-top-left-radius: 28rpx;
+  border-top-right-radius: 28rpx;
+  z-index: 999;
+}
+.commentBox .titleBox{
+  height: 100rpx;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx;
+  box-sizing: border-box;
+}
+.commentBox .titleBox .close{
+  width: 48rpx;
+  height: 48rpx;
+}
+
+.commentMainBox{
+  background-color: rgb(255, 255, 255);
+  height: 700rpx;
+  overflow: scroll;
+}
+
+.commentInput{
+  box-sizing: border-box;
+  width: 690rpx;
+  height: 72rpx;
+  line-height: 72rpx;
+  padding-left: 30rpx;
+  border-radius: 88rpx;
+  background-color: #F5F5F5;
+  font-size: 28rpx;
+  position: absolute;
+  bottom: 20rpx;
+  left: 30rpx;
+}

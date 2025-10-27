@@ -1,0 +1,39 @@
+/* components/MyNavigation/index.wxss */
+.navigation{
+  width: 100vw;
+  height: 44px;
+  position: fixed;
+}
+.title{
+  width: 450rpx;
+  color:#000;
+  font-size: 34rpx;
+  line-height: 44px;
+  position: absolute;
+  left: 50%;
+  transform:translate(-50%,0);
+  white-space:nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: center;
+  font-weight: bold;
+}
+.navigation .returnBox{
+  width: 40px;
+  height: 40px;
+  display: inline-block;
+  margin-top: 2px;
+}
+.navigation .returnBox .returnIcon{
+  width: 42rpx;
+  height: 42rpx;
+  margin-left: 18rpx;
+  margin-top: 18rpx;
+}
+.navigationBottomNav{
+  position: fixed;
+  width: 750rpx;
+  bottom: 0;
+  background: #FFF;
+  
+}

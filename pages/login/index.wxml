@@ -1,0 +1,90 @@
+<!--pages/login/index.wxml-->
+<view class="loginBox">
+  <MyNavigation title-name="{{titleName}}" show-back="{{showBack}}" bind:returnBack="returnBack" return-back-self="{{returnBackSelf}}"></MyNavigation>
+  <view class="loginMainBox" style="margin-top:{{navHeight}}px;">
+    <view class="commonMainBox wxLoginBox">
+      <view class="logoBox">
+        <image mode="scaleToFill" src="/res/images/logo.png"></image>
+      </view>
+      <view class="privacyPolicyMainBox">
+        <view class="privacyPolicyBox">
+          <image src="/res/images/select_active_icon.png" wx:if="{{agreeStatus}}" bindtap="toggleAgree"/>
+          <image src="/res/images/select_common_icon.png" bindtap="toggleAgree" wx:else/>
+          <text 
+            class="mainText" 
+            bindtap="getPrivacy">《用户隐私政策》</text>
+          <text>及</text>
+          <text 
+            class="mainText" 
+            bindtap="getUserAgreement">《用户服务协议》</text>
+        </view>
+        <view class="privacyPolicyTipBox">
+          <text>点击</text>
+          <image src="/res/images/select_tip_icon.png"></image>
+          <text>同意用户隐私政策及用户服务协议</text>
+        </view>
+      </view>
+      <!-- open-type="getUserInfo" bindgetuserinfo="bindgetuserinfo"  -->
+      <button 
+        wx:if="{{agreeStatus && userInfoStyle == 1}}" 
+        class="operationBtn" 
+        open-type="getUserInfo" 
+        bindgetuserinfo="bindgetuserinfo" >
+        微信登录
+      </button>
+      <button 
+        wx:if="{{agreeStatus && userInfoStyle == 2}}" 
+        class="operationBtn" 
+        bindtap="getUserProfile" >
+        微信登录
+      </button>
+      <button 
+        wx:if="{{agreeStatus && userInfoStyle == 3}}" 
+        class="operationBtn"
+        bindtap="showUserInfoCustomModal">
+        微信登录
+      </button>
+    </view>
+  </view>
+  <!--获取用户信息的弹窗-->
+  <BottomModel
+    wx:if="{{userInfoCustomModalShow}}">
+    <view class="userInfoCustomModal" slot="content">
+      <view class="topTitleBox">
+        <view class="modalTitleBox">授权用户信息</view>
+        <image 
+          class="closeIcon"
+          src="/res/images/login/close_icon.png"></image>
+      </view>
+      <form class="formBox" catchsubmit="formSubmit" >
+        <view class="formItemBox">
+          <view class="nameBox">头像:</view>
+          <view class="valueBox">
+            <button 
+              class="avatar-wrapper" 
+              open-type="chooseAvatar" 
+              bind:chooseavatar="onChooseAvatar">
+              <image class="avatar" src="{{form.avatarUrl}}"></image>
+            </button> 
+          </view>
+        </view>
+        <view class="formItemBox">
+          <view class="nameBox">昵称:</view>
+          <view class="valueBox">
+            <input 
+              type="nickname" 
+              name="nickName"
+              class="inputBox" 
+              placeholder="请输入昵称"/>
+          </view>
+        </view>
+        <button
+          class="formSubmitBtn" 
+          type="primary" 
+          formType="submit">提交</button>
+      </form>
+      
+    </view>
+  </BottomModel>
+</view>
+

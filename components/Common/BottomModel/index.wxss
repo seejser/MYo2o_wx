@@ -1,0 +1,35 @@
+/* components/common_model/BottomModel/index.wxss */
+.BottomModelView{
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999;
+  background:rgba(0,0,0,.6);
+}
+.BottomModelView .mainBottomModel{
+  position: fixed;
+  bottom: 0%;
+  left: 0;
+  width: 100vw;
+  height: auto;
+  background: #FFF;
+  border-top-left-radius: 12rpx;
+  border-top-right-radius: 12rpx;
+  animation:bottomAnim 500ms;
+	-webkit-animation:bottomAnim 500ms;
+}
+
+@keyframes bottomAnim
+{
+    from {bottom: -100%;}
+    to {bottom: 0;}
+}
+ 
+/*Safari 和 Chrome:*/
+@-webkit-keyframes bottomAnim
+{
+  from {bottom: -100%;}
+  to {bottom: 0;}
+}

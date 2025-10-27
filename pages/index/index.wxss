@@ -1,0 +1,20 @@
+/**index.wxss**/
+.mainView{
+  width:100vw;
+  height:100vh;
+  overflow: hidden;
+  background: #F7F8FA;
+}
+.pageTopBg{
+  width: 100vw;
+  height: 300rpx;
+  user-select: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+.contentView{
+  width:100vw;
+  overflow-y: scroll;
+  position: relative;
+}

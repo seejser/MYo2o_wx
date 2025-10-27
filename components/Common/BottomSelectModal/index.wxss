@@ -1,0 +1,120 @@
+/* components/common_model/BottomSelectModel/index.wxss */
+.bottomSelectModel{
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background:rgba(0, 0, 0, .6);
+  left: 0;
+  top: 0;
+  z-index: 10;
+}
+.bottomSelectMainBox{
+  width: 750rpx;
+  height: 500rpx;
+  background: #FFFFFF;
+  border-radius: 14rpx 14rpx 0rpx 0rpx;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  animation:bottomAnim 500ms;
+	-webkit-animation:bottomAnim 500ms;
+}
+@keyframes bottomAnim
+{
+    from {bottom: -100%;}
+    to {bottom: 0;}
+}
+ 
+/*Safari 和 Chrome:*/
+@-webkit-keyframes bottomAnim
+{
+  from {bottom: -100%;}
+  to {bottom: 0;}
+}
+.bottomSelectMainBox .titleBox{
+  width: 100%;
+  height: 90rpx;
+  border-bottom: 1rpx solid #E8E8E8;
+  display: flex;
+  display: -webkit-flex;
+  justify-content:space-between;
+  -webkit-justify-content: space-between;
+  align-items: center;
+  -webkit-align-items: center;
+  box-sizing: border-box;
+  padding: 0 30rpx;
+}
+.bottomSelectMainBox .titleBox .cancelBtn{
+  color: #888888;
+  font-size: 26rpx;
+}
+.bottomSelectMainBox .titleBox .titleText{
+  color: #333333;
+  font-size: 28rpx;
+}
+.bottomSelectMainBox .titleBox .sureBtn{
+  color: #183E81;
+  font-size: 26rpx;
+}
+.bottomSelectMainBox .selectMainBox{
+  width: 100%;
+  height: 410rpx;
+  overflow-y: scroll;
+  padding: 0 30rpx;
+  position: relative;
+  box-sizing: border-box;
+}
+.bottomSelectMainBox .selectMainItem{
+  border-bottom: 1rpx solid #E8E8E8;
+}
+.bottomSelectMainBox .selectMainItem:last-child{
+  border-bottom:none;
+}
+.bottomSelectMainBox .active{
+  background: rgba(0,94,255,0.05);
+}
+.bottomSelectMainBox .selectContentBox{
+  width: 100%;
+  height: 90rpx;
+  display: flex;
+  display: -webkit-flex;
+  justify-content:space-between;
+  -webkit-justify-content: space-between;
+  align-items: center;
+  -webkit-align-items: center;
+}
+.bottomSelectMainBox .selectContentBox .nameBox{
+  font-size: 28rpx;
+  color: #333333;
+}
+.bottomSelectMainBox .selectContentBox image{
+  width: 24rpx;
+  height: 20rpx;
+}
+.bottomSelectMainBox .selectItemContentBox{
+  width: 100%;
+  display: flex;
+  display: -webkit-flex;
+  align-items: center;
+  -webkit-align-items: center;
+  flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+  -webkit-flex-wrap: wrap;
+}
+.bottomSelectMainBox .selectItemContentBox .itemContentBox{
+  width: auto;
+  height: 60rpx;
+  color: #333;
+  font-size: 22rpx;
+  background: #F0F0F0;
+  border-radius: 10rpx;
+  text-align: center;
+  box-sizing: border-box;
+  padding: 16rpx 20rpx 0 20rpx;
+  margin-right: 20rpx;
+  margin-bottom: 20rpx;
+}
+.bottomSelectMainBox .selectItemContentBox .itemContentBox.active{
+  background: #183E81;
+  color: #FFF;
+}

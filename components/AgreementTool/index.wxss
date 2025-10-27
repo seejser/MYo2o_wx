@@ -1,0 +1,34 @@
+/* components/AgreementTool/index.wxss */
+.agreementToolBox{
+  box-sizing: border-box;
+  padding: 0rpx 30rpx;
+  margin:40rpx 0rpx;
+  color: #616C88;
+  font-size: 26rpx;
+}
+.agreementToolBox text{
+  color: #005EFF;
+}
+/*checkbox 选项框大小  */
+checkbox .wx-checkbox-input {
+  width: 20rpx;
+  height: 20rpx;
+  border-color: #8189A0 !important;
+  flex-shrink: 0;
+}
+/*checkbox选中后样式  */
+checkbox .wx-checkbox-input.wx-checkbox-input-checked {
+  background: #005EFF;
+}
+/*checkbox选中后图标样式  */
+checkbox .wx-checkbox-input.wx-checkbox-input-checked::before {
+  width: 18rpx;
+  height: 18rpx;
+  line-height: 18rpx;
+  text-align: center;
+  font-size: 18rpx;
+  color: #FFF;
+  background: transparent;
+  transform: translate(-50%, -50%) scale(1);
+  -webkit-transform: translate(-50%, -50%) scale(1);
+}

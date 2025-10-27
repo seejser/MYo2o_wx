@@ -1,0 +1,19 @@
+<!--components/MyNavigation/index.wxml-->
+<view class="navigation" style="top:{{statusBarHeight}}px">
+  <view 
+    wx:if="{{showBack}}"
+    bindtap="returnBack"
+    class="returnBox">
+    <image 
+      class="returnIcon" 
+      src="/res/images/return_icon.png" 
+      wx:if="{{returnBackStyle == 'black'}}" ></image>
+    <image 
+      class="returnIcon" 
+      src="/res/images/return_icon.png" 
+      wx:if="{{returnBackStyle == 'light'}}"></image>
+  </view>
+  <span class="title" style="color:{{titleNameColor}}">{{titleName}}</span>
+  <view class="navigationBottomNav" style="height:{{tabbarHeight}}px"></view>
+</view>
+

@@ -1,0 +1,19 @@
+<!--components/Image/ImageListUploadVertical/index.wxml-->
+
+<view class="uploadImageBox" bindtap="uploadImage">
+  <image class="uploadImage" src="/res/images/add_image_icon.png" />
+  <view class="uploadText" wx:if="{{picMaxCount>0}}">上传证件照（{{8-picMaxCount}}/8）</view>
+  <view class="uploadMaxText" wx:else>
+    <view> 当前上传图片数量已满（8/8）</view>
+    <view>请删除后再继续上传</view>
+  </view>
+</view>
+
+<view class="uploadImageListBox">
+  <view wx:for="{{list}}" wx:key="index" class="picBox">
+    <view class="picMainBox">
+      <image class="image" src="{{item}}" mode="aspectFill" data-url="{{item}}" bindtap="previewImage" />
+    </view>
+    <image data-index="{{index}}" bindtap="deletePic" src="/res/images/delete_icon.png" class="deleteIcon" />
+  </view>
+</view>

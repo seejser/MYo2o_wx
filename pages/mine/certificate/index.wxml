@@ -1,0 +1,23 @@
+<!--pages/mine/certificate/index.wxml-->
+<view class="mainView">
+  <image class="pageTopBg" src="/res/images/page_top_bg.png" />
+  <MyNavigation showBack="{{true}}" title-name="证件列表"></MyNavigation>
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+
+    <view class="certificateItemBox" wx:if="{{item._id}}" wx:for="{{certificateList}}" wx:key="value" style="border:1px solid {{item.bdc}};background: {{item.bgc}};">
+      <view class="titleBox">
+        <view class="title" style="color:{{item.color}}">{{item.name}}</view>
+        <image class="menuImg" src="/res/images/mine/menu_icon.png" mode="scaleToFill" bindtap="operationsSwitch" data-item="{{item}}" />
+      </view>
+      <PicPreview picList="{{item.pics}}"></PicPreview>
+    </view>
+    <BottomModel wx:if="{{operationShow}}">
+      <view class="operation" slot="content">
+        <view class="btn" bindtap="delCertificate">删除</view>
+        <view class="btn" bindtap="updateCertificate">重新上传</view>
+        <view class="btn" bindtap="operationsSwitch">取消</view>
+      </view>
+    </BottomModel>
+
+  </view>
+</view>

@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "MyNavigation": "/components/MyNavigation/index",
+    "AgreementTool": "/components/AgreementTool/index"
+  }
+}

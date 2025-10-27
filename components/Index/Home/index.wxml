@@ -1,0 +1,52 @@
+<!--components/Index/Home/index.wxml-->
+<view class="home" hidden="{{mainShow}}">
+  <Banner list="{{bannerList}}">
+  </Banner>
+
+  <view>
+    <!-- 服务 -->
+    <view class="coreBigBox">
+      <view class="coreItemBox" wx:for="{{coreList}}" wx:key="pic" bindtap="gotoPage" data-item="{{item}}">
+        <image class="coreImg" src="{{item.pic}}" mode="scaleToFill" />
+        <view class="coreText">{{item.text}}</view>
+      </view>
+    </view>
+
+    <!-- 核心服务 -->
+    <view class="bigTitle">
+      核心<text class="span">业务</text>
+    </view>
+    <view class="coreBusinessBox">
+      <view class="businessBox" wx:for="{{coreBusinessList}}" wx:key="pic" bindtap="gotoPage" data-item="{{item}}">
+        <image class="imgBox" src="{{item.pic}}" mode="scaleToFill" />
+        <view class="bannerTextBox">
+          <view class="bannerTitle" style="color:{{item.titleC}}">{{item.title}}</view>
+          <view class="bannerText" style="color:{{item.textC}}">
+            <view>{{item.text1}}</view>
+            <view>{{item.text1}}</view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 其他服务 -->
+    <view class="bigTitle">
+      其他<text class="span">业务</text>
+    </view>
+    <view class="serviceBigBox">
+      <view class="serviceItemBox" wx:for="{{serviceList}}" wx:key="pic" bindtap="gotoPage" data-item="{{item}}">
+        <image class="serviceItemImage" src="{{item.pic}}" mode="scaleToFill" />
+        <view class="serviceItemView">
+          {{item.text}}
+        </view>
+      </view>
+    </view>
+
+    <!-- 客服 -->
+    <view class="customerService">
+      <button class="customerServiceBtn" size="mini" open-type="contact" bindcontact="handleContact">
+        <image class="csImg" src="/res/images/home/service5.png" mode="scaleToFill" />
+      </button>
+    </view>
+  </view>
+</view>

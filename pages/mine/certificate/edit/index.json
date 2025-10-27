@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "MyNavigation": "/components/MyNavigation/index",
+    "ImageListUploadVertical": "/components/Image/ImageListUploadVertical/index",
+    "BottomSelectModal":"/components/Common/BottomSelectModal/index"
+  }
+}

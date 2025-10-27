@@ -1,0 +1,88 @@
+/* pages/mine/certificate/edit/index.wxss */
+.mainView{
+  width:100vw;
+  height:100vh;
+  overflow: hidden;
+  background: #F7F8FA;
+}
+.pageTopBg{
+  width: 100vw;
+  height: 300rpx;
+  user-select: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+.contentView{
+  width:100vw;
+  overflow-y: scroll;
+  position: relative;
+  background: #FFF;
+  border-radius: 20rpx 20rpx 0rpx 0rpx;
+  padding: 30rpx;
+  box-sizing: border-box;
+}
+
+.warningBox{
+  width: 690rpx;
+  height: 60rpx;
+  background-color: #FFECEC;
+  padding: 14rpx 20rpx;
+  border-radius: 8rpx;
+  margin: 0 auto ;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  
+}
+.warningImg{
+  width: 32rpx;
+  height: 32rpx;
+}
+.warningText{
+  font-size: 22rpx;
+  color: #FC4F52;
+  margin-left: 14rpx;
+  border-radius: 8rpx;
+}
+.editTitle{
+  font-size: 26rpx;
+  margin: 36rpx 0 20rpx;
+}
+/* 下拉 */
+.dropdownMenu{
+  width: 690rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  padding-left: 20rpx;
+  box-sizing: border-box;
+  border: 1rpx solid #EAEDF5;
+  border-radius: 10rpx;
+  color: #005eff;
+  font-size: 26rpx;
+}
+
+/* 上传证件照 */
+.uploadBox{
+  width: 690rpx;
+  height: 360rpx;
+  margin-top: 40rpx;
+  background-color: #FCFDFF;
+  text-align: center;
+  border: 1px dashed #EAEDF5;
+  display: flex;
+  align-items: center;
+}
+
+.btn{
+  width: 690rpx;
+  height: 88rpx;
+  line-height: 88rpx;
+  background-color: #005eff;
+  color: #fff;
+  border-radius: 84rpx;
+  text-align: center;
+  font-size: 30rpx;
+  position: absolute;
+  bottom: 50rpx;
+}

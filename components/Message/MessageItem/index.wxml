@@ -1,0 +1,9 @@
+<!--components/Message/MessageItem/index.wxml-->
+<view class="messageItemBox" bindtap="gotoDetail">
+  <view class="messageTitleBox">
+    <view class="leftBox">{{MESSAGE_STYLE_MAP[item.style]}}</view>
+    <view class="rightBox">{{date}}</view>
+  </view>
+  <view class="messageContentBox">{{item.content}}</view>
+</view>
+

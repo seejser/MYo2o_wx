@@ -1,0 +1,7 @@
+/* pages/webpage/index.wxss */
+.mainView{
+  width:100vw;
+  height:100vh;
+  overflow: hidden;
+  background: #ffffff;
+}

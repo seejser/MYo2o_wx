@@ -1,0 +1,2 @@
+<!--components/Common/CommonButton/index.wxml-->
+<view class="commonButtonBox {{color}}">{{text}}</view>

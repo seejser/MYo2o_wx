@@ -1,0 +1,38 @@
+<!--index.wxml-->
+<view class="mainView">
+  <image 
+    class="pageTopBg"
+    src="/res/images/page_top_bg.png" />
+  <MyNavigation title-name="{{tabList[tabIndex].nav_name}}"></MyNavigation>
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+    <Home 
+      id="homeComp" 
+      main-show="{{tabIndex != 0}}" 
+      content-height="{{contentHeight}}"
+      bindgotoPiazza="gotoPiazza"
+      navHeight="{{navHeight}}"></Home>
+    <Piazza 
+      id="piazzaComp" 
+      main-show="{{tabIndex != 1}}" 
+      content-height="{{contentHeight}}"
+      bindclickShare="clickShare"
+      navHeight="{{navHeight}}"></Piazza>
+    <Msg 
+      id="msgComp" 
+      main-show="{{tabIndex != 3}}" 
+      content-height="{{contentHeight}}"
+      navHeight="{{navHeight}}"></Msg>
+    <Mine 
+      id="mineComp"
+      main-show="{{tabIndex != 4}}" 
+      content-height="{{contentHeight}}"></Mine>
+  </view>
+  <FooterNav
+    tabbar-height="{{tabbarHeight}}"
+    menu-list="{{menuList}}" 
+    menu-index="{{menuIndex}}" 
+    tab-index="{{tabIndex}}" 
+    tab-list="{{tabList}}" 
+    bind:tabChange="tabChange"
+    bind:menuChange="menuChange"></FooterNav>
+</view>

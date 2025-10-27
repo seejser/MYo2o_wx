@@ -1,0 +1,41 @@
+<!--components/common_model/BottomSelectModel/index.wxml-->
+<view class="bottomSelectModel" wx:if="{{showStatus}}">
+  <view class="bottomSelectMainBox">
+    <view class="titleBox">
+      <view class="cancelBtn" bindtap="cancel">取消</view>
+      <view class="titleText" >{{title}}</view>
+      <text class="sureBtn" bindtap="makeSure">确定</text>
+    </view>
+    <view class="selectMainBox">
+      <view 
+        class="selectMainItem {{index==num ? 'active' : ''}}"
+        wx:for-index="index" 
+        wx:key="index" 
+        wx:for="{{list}}" >
+        <view 
+          class="selectContentBox" 
+          data-index="{{index}}"
+          bindtap="toggleSelect">
+          <view class="nameBox">{{item.name}}</view>
+        </view>
+        
+        <view 
+          class="selectItemContentBox" 
+          style="{{item.is_select == 1 ? '' : 'display:none'}}">
+          <view
+            data-name="{{item.name}}"
+            data-child="{{item_info.name}}"
+            bindtap="selectItem" 
+            wx:for-item="item_info" 
+            wx:for-index="item_index" 
+            wx:key="item_index" 
+            wx:for="{{item.childList}}"
+            class="itemContentBox {{selectArray && selectArray.length == 2 && selectArray[0] == item.name && selectArray[1] == item_info.name ? 'active' : ''}}">
+            {{item_info.name}}
+          </view>
+        </view>
+      </view>
+    </view>
+    
+  </view>
+</view>

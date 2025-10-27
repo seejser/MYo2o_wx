@@ -1,0 +1,13 @@
+<!--components/mine/PicPreview/index.wxml-->
+<view class="picPreviewBox">
+  <view class="picPreviewMainBox">
+
+    <view class="picPreviewItem" wx:for="{{picList}}" wx:for-item="pic" wx:key="index">
+      <image class="picPreviewImg" src="{{pic}}" mode="aspectFit" data-url="{{pic}}" bindtap="previewImage" />
+      <view class="maskBox" wx:if="{{index==3 && picList.length>4}}">
+        <image class="maskImg" src="/res/images/mine/more_icon.png" mode="scaleToFill"/>
+        <view class="maskText">{{picTotal}}张</view>
+      </view>
+    </view>
+  </view>
+</view>

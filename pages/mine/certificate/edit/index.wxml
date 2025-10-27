@@ -1,0 +1,26 @@
+<!--pages/mine/certificate/edit/index.wxml-->
+<view class="mainView">
+  <image class="pageTopBg" src="/res/images/page_top_bg.png" />
+  <MyNavigation showBack="{{true}}" title-name="上传证件"></MyNavigation>
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+
+    <view class="warningBox">
+      <image class="warningImg" src="/res/images/mine/warning_icon.png" mode="scaleToFill" />
+      <view class="warningText">办理业务需要先进行身份信息认证，请提供有效的身份信息。</view>
+    </view>
+
+    <view class="editTitle">证件类型</view>
+    <view class="dropdownMenu" bindtap="selectCertificateType">
+      <picker bindchange="bindPickerChange" value="{{index}}" range="{{selectArray}}">
+      <view class="picker">
+        {{selectArray[index]}}
+      </view>
+    </picker>
+    </view>
+
+    <!-- 上传证件照 -->
+    <ImageListUploadVertical list="{{picList}}" bindpicChange="picChange" maxCount="8"></ImageListUploadVertical>
+
+    <view class="btn" bindtap="uploadCertificate">{{btnText}}</view>
+  </view>
+</view>

@@ -1,0 +1,5 @@
+<!--pages/webpage/index.wxml-->
+<web-view 
+  src="{{webUrl}}"
+  style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+</web-view>

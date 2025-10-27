@@ -1,0 +1,13 @@
+<!--components/modal/QrcodeModal/index.wxml-->
+<view class="QrcodeModalBox" hidden="{{!mainShow}}">
+  <view class="QrcodeModalBgBox" bindtap="closeModal"></view>
+  <view class="QrcodeMainBox">
+    <view class="QrcodeBox" wx:if="{{qrcodeUrl}}">
+      <image src="{{qrcodeUrl}}" show-menu-by-longpress="{{true}}"/>
+    </view>
+    <view class="TipTextBox">
+      <view>请长按保存图片 微信扫码关注后</view>
+      <view>即可进行通知</view>
+    </view>
+  </view>
+</view>

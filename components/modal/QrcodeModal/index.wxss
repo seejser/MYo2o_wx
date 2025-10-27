@@ -1,0 +1,73 @@
+/* components/modal/QrcodeModal/index.wxss */
+.QrcodeModalBox{
+  width: 100vw;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 999;
+}
+.QrcodeModalBgBox{
+  position: absolute;
+  width: 100vw;
+  height: 100vh;
+  left: 0;
+  top: 0;
+  background: rgba(0,0,0,.7);
+}
+.QrcodeMainBox{
+  position: absolute;
+  z-index: 2;
+  width: 100vw;
+  top: 50%;
+  transform:translateY(-50%);
+  display: flex;
+  display: -webkit-flex;
+  align-items: center;
+  -webkit-align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  -webkit-justify-content: center;
+  animation: modalAnim 500ms;
+  -webkit-animation: modalAnim 500ms; 
+}
+.QrcodeMainBox .QrcodeBox{
+  width: 450rpx;
+  height: 450rpx;
+  box-sizing: border-box;
+  border-radius: 20rpx;
+  background: #FFF;
+  overflow: hidden;
+}
+.QrcodeMainBox .QrcodeBox image{
+  width: 450rpx;
+  height: 450rpx;
+}
+.QrcodeMainBox .TipTextBox{
+  color: #FFF;
+  font-size: 2;
+  margin-top: 50rpx;
+  box-sizing: border-box;
+  padding:0 50rpx;
+  text-align: center;
+}
+
+@keyframes modalAnim
+{
+    from {
+      top: 100vh;
+    }
+    to {
+      top: 50%;
+    }
+}
+ 
+@-webkit-keyframes modalAnim /* Safari 与 Chrome */
+{
+  from {
+    top: 100vh;
+  }
+  to {
+    top: 50%;
+  }
+}

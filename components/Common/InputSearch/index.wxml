@@ -1,0 +1,23 @@
+<!--components/Common/InputSearch/index.wxml-->
+<view class="InputSearchBox"> 
+  <view class="InputSearchMainBox">
+    <input 
+      bindinput="bindKeyInput"
+      class="inptBox" 
+      placeholder-style="color:#7286AA;"
+      value="{{search}}" 
+      always-embed="{{true}}"
+      placeholder="{{placeholder}}"/>
+    <view 
+      class="clearTextBtn" 
+      wx:if="{{search.length > 0}}"
+      bindtap="clearSearch">
+      <image src="/res/images/delete_gray_icon.png" />
+    </view>
+    <view class="searchIconBox" bindtap="search">
+      <image 
+        src="/res/images/common_search_icon.png"
+        class="searchIcon"/>
+    </view>
+  </view>
+</view>

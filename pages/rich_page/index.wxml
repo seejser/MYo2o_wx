@@ -1,0 +1,13 @@
+<!--pages/rich_page/index.wxml-->
+<view class="mainView">
+  <MyNavigation
+    show-back="{{true}}" 
+    return-back-style="light"
+    title-name="{{title}}">
+  </MyNavigation>
+  <view 
+    class="ql-container contentView" 
+    style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+    <rich-text class="ql-editor" nodes="{{content}}"></rich-text>
+  </view>
+</view>

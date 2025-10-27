@@ -1,0 +1,14 @@
+/* components/Image/UploadImage/index.wxss */
+.uploadImageBox{
+  width: 156rpx;
+  height: 156rpx;
+  background: #FFFFFF;
+  border: 1rpx dashed #eaedf5;
+  border-radius: 10rpx;
+}
+.uploadImageBox .uploadImage{
+  width: 48rpx;
+  height: 48rpx;
+  display: block;
+  margin: 54rpx;
+}

@@ -1,0 +1,41 @@
+/* components/Message/MessageItem/index.wxss */
+.messageItemBox{
+  width: 710rpx;
+  background: linear-gradient(360deg, #FFFFFF 0%, #F3F5F9 100%);
+  box-shadow: 0rpx 4rpx 24rpx 2rpx rgba(226, 230, 235, 0.5);
+  border-radius: 12rpx;
+  border: 2rpx solid #FFFFFF;
+  margin-left: 20rpx;
+  box-sizing: border-box;
+  padding: 20rpx;
+  position: relative;
+  margin-bottom: 20rpx;
+}
+.messageItemBox .messageTitleBox{
+  width: 100%;
+  display: flex;
+  display: -webkit-flex;
+  align-items: cener;
+  -webkit-align-items: cener;
+  justify-content: space-between;
+  -webkit-justify-content: space-between;
+  margin-bottom: 20rpx;
+}
+.messageItemBox .messageTitleBox .leftBox{
+  color: #000000;
+  font-size: 28rpx;
+  display: inline-block;
+}
+.messageItemBox .messageTitleBox .rightBox{
+  color: #7286AA;
+  font-size: 22rpx;
+}
+.messageItemBox .messageContentBox{
+  width: 100%;
+  background: #F1F4F6;
+  border-radius: 8rpx;
+  color: #7286AA;
+  font-size: 26rpx;
+  box-sizing: border-box;
+  padding: 20rpx;
+}

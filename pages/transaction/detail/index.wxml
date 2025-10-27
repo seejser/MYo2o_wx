@@ -1,0 +1,44 @@
+<!--pages/transaction/detail/index.wxml-->
+<view class="mainView">
+  <MyNavigation showBack="{{true}}" title-name="业务详情"></MyNavigation>
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+    <image class="bannerPic" src="{{detailData.pic}}" mode="scaleToFill" />
+    <view class="detailMainBox">
+      <view class="titleBox">
+        <view class="left">
+          <view class="priceBox">￥<text class="price">{{detailData.amount}}</text></view>
+          <view class="title">{{detailData.title}}</view>
+        </view>
+        <view class="shareBox">
+          <button class="shareBtn" size="mini" open-type="share">
+            <image class="shareImg" src="/res/images/share_icon.png" mode="scaleToFill" />
+            <view class="sharxText">分享</view>
+          </button>
+        </view>
+      </view>
+      <view class="briefBox">{{detailData.brief}}</view>
+      <view class="hr"></view>
+
+      <!-- 业务范围 -->
+      <view class="scopeBigBox">
+        <view class="scopeTitel">业务范围</view>
+        <view class="scopeItemBox">
+          <view class="scopeItem" wx:for="{{detailData.scopeList}}" wx:key="*this">
+            {{item}}
+          </view>
+        </view>
+      </view>
+      <view class="hr"></view>
+
+      <view class="contentBox">
+        <view class="scopeTitel">业务介绍</view>
+        <rich-text nodes="{{content}}"></rich-text>
+      </view>
+    </view>
+
+    <view class="phoneBox" bindtap="makePhoneCall">
+      <image class="phoneImg" src="/res/images/phone_icon.png" mode="scaleToFill" />
+    </view>
+    <view class="submitBtn" bindtap="gotoPage">提交需求</view>
+  </view>
+</view>

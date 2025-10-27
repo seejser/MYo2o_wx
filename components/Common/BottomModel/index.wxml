@@ -1,0 +1,6 @@
+<!--components/common_model/BottomModel/index.wxml-->
+<view class="BottomModelView">
+  <view class="mainBottomModel">
+    <slot name="content"></slot>
+  </view>
+</view>

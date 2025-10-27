@@ -1,0 +1,23 @@
+<!--components/Index/Mine/index.wxml-->
+<view class="mine" hidden="{{mainShow}}"> 
+  <!-- 头像 -->
+  <view class="headBox" wx:if="{{userInfo}}">
+    <image class="headPic" src="{{userInfo.avatarUrl}}" mode="scaleToFill" />
+    <view class="userNameBox">{{userInfo.nickName}}</view>
+  </view>
+  <view class="headBox" wx:else >
+    <image class="headPic" bindtap="gotoLogin" src="/res/images/mine/user_icon.png" mode="scaleToFill" />
+    <view class="noUserNameBox" bindtap="gotoLogin">点击登陆</view>
+  </view>
+
+  <view class="myMainBox">
+    <view class="mainBox" wx:for="{{uploadList}}" wx:key="*this" bindtap="gotoPage" data-item="{{item}}">
+      <image class="mainImg" src="{{item.pic}}" mode="scaleToFill" />
+      <view class="mainText">
+        {{item.text}}
+      </view>
+     <image class="mainArrow" src="/res/images/mine/arrow_icon.png" mode="scaleToFill"/>
+    </view>
+  </view>
+</view>
+

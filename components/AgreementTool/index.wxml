@@ -1,0 +1,7 @@
+<!--components/AgreementTool/index.wxml-->
+<view class="agreementToolBox">
+  <checkbox-group bindchange="agreementChange">
+    <checkbox value="agreement"/>
+    已阅读并同意<text bindtap="gotoPrivacy">《用户隐私政策》</text>及<text bindtap="gotoAgreement">《用户服务协议》</text>
+  </checkbox-group>
+</view>

@@ -1,0 +1,40 @@
+<!--pages/transaction/index.wxml-->
+<view class="mainView">
+  <image class="pageTopBg" src="/res/images/page_top_bg.png" />
+  <MyNavigation showBack="{{true}}" title-name="核心业务"></MyNavigation>
+
+  <view class="contentView" style="height:{{contentHeight}}px;margin-top:{{navHeight}}px;">
+    <image class="bannerImg" src="/res/images/transaction_banner.png" mode="scaleToFill" />
+
+    <!-- 业务 -->
+    <view class="transactionBigBox">
+      <!-- 左边 -->
+      <scroll-view class="transactionTitle" scroll-y show-scrollbar="false">
+        <view class="item" wx:for="{{transactionTitle}}" wx:key="*this">
+        <view class="{{index == tag - 1 ?'con':''}}" 
+        data-index="{{index}}" 
+        bindtap="setKey"
+        data-value="{{item.value}}"
+        >
+            {{item.name}}
+        </view>
+    </view>
+      </scroll-view>
+      <!-- 右边 -->
+      <scroll-view class="transactionContent" scroll-y>
+        <navigator url="/pages/transaction/detail/index?id={{item._id}}" hover-class="none" class="contentItem" wx:for="{{transactionList}}" wx:key="_id">
+        <view class="contentPicBox">
+          <image class="contentPic" src="{{item.pic}}" mode="heightFix"/>
+        </view>
+          <view class="contentMain">
+            <view class="title">{{item.title}}</view>
+            <view class="brief">{{item.scopeList[0]}}</view>
+            <view class="priceBox">￥<text class="price">{{item.amount}}</text></view>
+          </view>
+        </navigator>
+      </scroll-view>
+
+    </view>
+  </view>
+
+</view>

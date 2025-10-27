@@ -1,0 +1,5 @@
+<!--components/Image/UploadImage/index.wxml-->
+<view class="uploadImageBox" bindtap="uploadImage">
+  <image class="uploadImage" src="/res/images/add_image_icon.png" />
+</view>
+

@@ -1,0 +1,133 @@
+/* pages/publish/index.wxss */
+.mainView {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  background: #F7F8FA;
+}
+
+.pageTopBg {
+  width: 100vw;
+  height: 300rpx;
+  user-select: none;
+  position: fixed;
+  left: 0;
+  top: 0;
+}
+
+.contentView {
+  width: 100vw;
+  overflow-y: scroll;
+  position: relative;
+  background: #FFF;
+  border-radius: 20rpx 20rpx 0rpx 0rpx;
+}
+
+
+.addDemandBox {
+  border-radius: 20rpx;
+  background-color: #fff;
+  margin-top: 34rpx;
+}
+
+.hr {
+  margin: 30rpx auto;
+  border: 1rpx solid #EAEDF5;
+}
+
+.bannerBox {
+  width: 690rpx;
+  height: 220rpx;
+  background-color: #F2F6FF;
+  border-radius: 16rpx;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 30rpx;
+  box-sizing: border-box;
+}
+
+.bannerBox .left {
+  width: 160rpx;
+  height: 160rpx;
+  border-radius: 12rpx;
+  margin-right: 30rpx;
+  position: relative;
+  overflow: hidden;
+}
+.bannerBox .left .leftImg{
+  height: 160rpx;
+  border-radius: 12rpx;
+  position: absolute;
+  top: 0%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bannerBox .right {
+  height: 160rpx;
+  position: relative;
+}
+
+.bannerBox .right .title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #080808;
+  line-height: 44rpx;
+}
+
+.text {
+  font-size: 26rpx;
+  font-weight: 400;
+  color: #A2A6B4;
+  line-height: 44rpx;
+}
+
+.price {
+  font-size: 22rpx;
+  font-weight: 600;
+  position: absolute;
+  bottom: 0%;
+  color: #FF7C32;
+}
+
+.fromBox {
+  width: 690rpx;
+  margin: 40rpx auto;
+}
+
+.fromTitle {
+  font-size: 26rpx;
+  margin-left: 2rpx;
+}
+
+.fromInput,
+.fromText {
+  width: 100%;
+  height: 88rpx;
+  margin-top: 20rpx;
+  border: 2rpx solid #EAEDF5;
+  border-radius: 10rpx;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+}
+
+.fromText {
+  height: 176rpx;
+  padding-top: 10rpx;
+}
+
+.addDemandDtn {
+  width: 690rpx;
+  height: 88rpx;
+  line-height: 54rpx;
+  background-color: #005eff;
+  color: #fff;
+  border-radius: 84rpx;
+  font-size: 30rpx;
+  font-weight: 600;
+  position: absolute;
+  bottom: 80rpx;
+  left: 50%;
+  transform: translateX(-50%);
+}

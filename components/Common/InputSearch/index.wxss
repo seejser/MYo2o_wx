@@ -1,0 +1,49 @@
+/* components/Common/InputSearch/index.wxss */
+.InputSearchBox{
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 20rpx;
+  background: #FFF;
+}
+.InputSearchMainBox{
+  width: 100%;
+  height: 80rpx;
+  background: #EDF1F5;
+  border-radius: 12rpx;
+  display: flex;
+  display: -webkit-flex;
+  align-items: center;
+  -webkit-align-items: center;
+  justify-content: space-between;
+  -webkit-justify-content: space-between;
+  box-sizing: border-box;
+  padding: 0 20rpx;
+}
+.InputSearchBox .inptBox{
+  font-size: 26rpx;
+  color: #000;
+  width: 100%;
+  padding-right: 10rpx;
+}
+.InputSearchBox .searchIconBox{
+  width: 70rpx;
+  height: 70rpx;
+  flex-shrink: 0;
+}
+.InputSearchBox .searchIcon{
+  width: 36rpx;
+  height: 36rpx;
+  margin: 16rpx;
+}
+.InputSearchBox .clearTextBtn{
+  width: 48rpx;
+  height: 48rpx;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.InputSearchBox .clearTextBtn image{
+  width: 40rpx;
+  height: 40rpx;
+  margin: 4rpx;
+}

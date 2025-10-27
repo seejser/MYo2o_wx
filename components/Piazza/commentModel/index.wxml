@@ -1,0 +1,42 @@
+<!--components/Model/piazza/commentModel/index.wxml-->
+<view class="commentModelBigBox">
+  <!-- 头像 -->
+  <image class="userPic" src="{{comItem.user.avatarUrl}}" mode="scaleToFill" />
+
+  <!-- 评论内容 -->
+  <view class="comMainBigBox">
+    <view class="name">{{comItem.user.nickName}}</view>
+    <view class="comText">{{comItem.content}}</view>
+    <view class="dateBox">
+      <view>{{dateTime}}</view>
+      <view class="btn" bindtap="child">回复</view>
+    </view>
+
+    <!-- 子评论 -->
+    <view class="childBigBox" wx:if="{{childData}}">
+      <!-- 头像 -->
+      <image class="childUserPic" src="{{childData.user.avatarUrl}}" mode="scaleToFill" />
+      <view class="childBox">
+        <view class="childName">{{childData.user.nickName}}</view>
+        <view class="childComText">{{childData.content}}</view>
+        <view class="childDateBox">
+          <view>{{dateTime}}</view>
+          <view class="childBtn" bindtap="delPost">删除</view>
+        </view>
+      </view>
+    </view>
+  </view>
+  <!-- 子评论输入框 -->
+  <view class="childComBox" wx:if="{{childStatus}}">
+    <input class="commentInput"
+     focus type="text" 
+     model:value="{{comValue}}" 
+     bindinput="fn" 
+     placeholder="回复{{comItem.user.nickName}}" 
+     bindconfirm="addChildId"
+     placeholder-style="color:#005EFF"
+     bindblur="outInput"
+      />
+  </view>
+
+</view>

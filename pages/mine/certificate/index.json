@@ -1,0 +1,7 @@
+{
+  "usingComponents": {
+    "MyNavigation": "/components/MyNavigation/index",
+    "PicPreview":"/components/mine/PicPreview/index",
+    "BottomModel":"/components/Common/BottomModel/index"
+  }
+}

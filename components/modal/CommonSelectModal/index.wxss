@@ -1,0 +1,65 @@
+/* components/modal/CommonSelectModal/index.wxss */
+.bottomSelectModel{
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background:rgba(0, 0, 0, .6);
+  left: 0;
+  top: 0;
+  z-index: 10;
+}
+.bottomSelectMainBox{
+  width: 750rpx;
+  height: 800rpx;
+  background: #FFFFFF;
+  border-radius: 14rpx 14rpx 0rpx 0rpx;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  animation:bottomAnim 500ms;
+	-webkit-animation:bottomAnim 500ms;
+}
+@keyframes bottomAnim
+{
+    from {bottom: -100%;}
+    to {bottom: 0;}
+}
+ 
+/*Safari 和 Chrome:*/
+@-webkit-keyframes bottomAnim
+{
+  from {bottom: -100%;}
+  to {bottom: 0;}
+}
+.bottomSelectMainBox .titleBox{
+  width: 100%;
+  height: 100rpx;
+  border-bottom: 1rpx solid #E8E8E8;
+  display: flex;
+  display: -webkit-flex;
+  justify-content:space-between;
+  -webkit-justify-content: space-between;
+  align-items: center;
+  -webkit-align-items: center;
+  box-sizing: border-box;
+  padding: 0 30rpx;
+}
+.bottomSelectMainBox .titleBox .cancelBtn{
+  color: #888888;
+  font-size: 32rpx;
+}
+.bottomSelectMainBox .titleBox .titleText{
+  color: #333333;
+  font-size: 32rpx;
+  font-weight: bold;
+}
+.bottomSelectMainBox .titleBox .sureBtn{
+  color: #183E81;
+  font-size: 32rpx;
+}
+.bottomSelectMainBox .selectMainBox{
+  width: 100%;
+  height: 700rpx;
+  position: relative;
+  box-sizing: border-box;
+}

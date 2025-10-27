@@ -1,0 +1,15 @@
+<!--components/Index/Msg/index.wxml-->
+<view class="msg" hidden="{{mainShow}}">
+  <view style="height:calc({{contentHeight}}px - 100rpx)">
+
+    <ScollView id="ScollView" bindrefresh="refresh" bindscrollLower="scrollLower" noMore="{{noMore}}" style="height:calc({{contentHeight}}px - 100rpx)">
+      <view class="msgItemBox" slot="content">
+        <view  wx:for="{{msgList}}" wx:key="_id">
+          <MsgModal magItem="{{item}}"></MsgModal>
+        </view>
+        
+      </view>
+    </ScollView>
+  </view>
+
+</view>
