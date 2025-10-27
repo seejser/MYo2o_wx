@@ -6,44 +6,52 @@ Page({
     contentHeight: 10000,
     tabbarHeight: 0,
     tabList: [{
-        name: '首页',
-        nav_name: '信息发布平台',
-        initStatus: false,
-        common_icon: '/res/images/nav_icon/home_icon.png',
-        active_icon: '/res/images/nav_icon/home_active_icon.png',
-        main_btn: false,
-      },
-      {
-        name: '广场',
-        nav_name: '广场',
-        initStatus: false,
-        common_icon: '/res/images/nav_icon/piazza_icon.png',
-        active_icon: '/res/images/nav_icon/piazza_active_icon.png',
-        main_btn: false,
-      },
-      {
-        name: '提交需求',
-        initStatus: false,
-        main_btn: true,
-        common_icon: '/res/images/nav_icon/publish_icon.png',
-        page: "/pages/requirement/index"
-      },
-      {
-        name: '消息',
-        nav_name: '消息',
-        initStatus: false,
-        common_icon: '/res/images/nav_icon/msg_icon.png',
-        active_icon: '/res/images/nav_icon/msg_active_icon.png',
-        main_btn: false,
-      },
-      {
-        name: '我的',
-        nav_name: '',
-        initStatus: false,
-        common_icon: '/res/images/nav_icon/mine_icon.png',
-        active_icon: '/res/images/nav_icon/mine_active_icon.png',
-        main_btn: false,
-      },
+      name: '首页',
+      nav_name: '信息发布平台',
+      initStatus: false,
+      common_icon: '/res/images/nav_icon/home_icon.png',
+      active_icon: '/res/images/nav_icon/home_active_icon.png',
+      main_btn: false,
+    },
+    // {
+    //   name: '广场',
+    //   nav_name: '广场',
+    //   initStatus: false,
+    //   common_icon: '/res/images/nav_icon/piazza_icon.png',
+    //   active_icon: '/res/images/nav_icon/piazza_active_icon.png',
+    //   main_btn: false,
+    // },
+    {
+      name: '分类',
+      nav_name: '分类',
+      initStatus: false,
+      common_icon: '/res/images/nav_icon/piazza_icon.png',
+      active_icon: '/res/images/nav_icon/piazza_active_icon.png',
+      main_btn: false,
+    },
+    {
+      name: '提交需求',
+      initStatus: false,
+      main_btn: true,
+      common_icon: '/res/images/nav_icon/publish_icon.png',
+      page: "/pages/requirement/index"
+    },
+    {
+      name: '消息',
+      nav_name: '消息',
+      initStatus: false,
+      common_icon: '/res/images/nav_icon/msg_icon.png',
+      active_icon: '/res/images/nav_icon/msg_active_icon.png',
+      main_btn: false,
+    },
+    {
+      name: '我的',
+      nav_name: '',
+      initStatus: false,
+      common_icon: '/res/images/nav_icon/mine_icon.png',
+      active_icon: '/res/images/nav_icon/mine_active_icon.png',
+      main_btn: false,
+    },
     ],
     shareFriendStatus: false,
     initShow: false,
@@ -71,10 +79,15 @@ Page({
         break;
       }
       case 1: {
-        if (!this.data.tabList[this.data.tabIndex].initStatus) {
-          tabName = "#piazzaComp";
-        }
-        break;
+        // if (!this.data.tabList[this.data.tabIndex].initStatus) {
+        //   tabName = "#piazzaComp";
+        // }
+        // break;
+        // 分类页 → 跳转到 pages/transaction/index
+        wx.redirectTo({
+          url: '/pages/transaction/index'
+        });
+        return; // 阻止继续执行后续代码
       }
       case 3: {
         if (!this.data.tabList[this.data.tabIndex].initStatus) {
