@@ -25,7 +25,7 @@ const getList = (params) => {
 
 // 业务详情
 const getDetail = (params) => {
-  console.log(params.data);
+  //console.log(params.data);
   mineRequest.get({
     funUrl: 'transaction/getDetail',
     data: params.data,

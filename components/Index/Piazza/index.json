@@ -1,8 +1,0 @@
-{
-  "component": true,
-  "usingComponents": {
-    "PiazzaModel": "/components/Piazza/piazzaModel/index",
-    "ScollView": "/components/Common/ScrollView/index",
-    "Commnet":"/components/Piazza/comment/index"
-  }
-}

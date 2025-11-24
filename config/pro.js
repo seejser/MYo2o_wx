@@ -1,4 +1,4 @@
 class ProConfig{
-  static apiUrl="https://mlapi.datasouler.com/api/mini/v1/";  
+  static apiUrl="https://mlapi.lqqnw.cn/api/mini/v1/";  
 }
 export default ProConfig;

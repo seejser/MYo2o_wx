@@ -1,7 +1,0 @@
-{
-  "component": true,
-  "usingComponents": {
-    "CommentModel":"/components/Piazza/commentModel/index",
-    "BottoomModel":"/components/modal/BottomModel/index"
-  }
-}

@@ -1,9 +1,11 @@
 import BaseConfig from '../config/index.js';
+console.log("当前的 API URL 是:", BaseConfig.apiUrl);
 class MineRequest{
 
   constructor(){
     this.apiUrl = BaseConfig.apiUrl;
   }
+  
   get(params){
     
     let {funUrl,data,success,fail,complete,autoLogin} = params;

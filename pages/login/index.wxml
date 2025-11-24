@@ -23,6 +23,9 @@
           <image src="/res/images/select_tip_icon.png"></image>
           <text>同意用户隐私政策及用户服务协议</text>
         </view>
+        <button class="cancelBtn" bind:tap="cancelBtn">
+        取消登录
+      </button >
       </view>
       <!-- open-type="getUserInfo" bindgetuserinfo="bindgetuserinfo"  -->
       <button 

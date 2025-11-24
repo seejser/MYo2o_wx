@@ -343,6 +343,11 @@ Page({
         this.hideUserInfoCustomModal();
       }
     })
+  },
+  cancelBtn:function(){
+    wx.navigateBack({
+      delta: -1,
+    })
   }
   
 })
